@@ -1,0 +1,311 @@
+{
+  "version": 2,
+  "output": "diagram.typ",
+  "autoExport": true,
+  "style": {
+    "styleVersion": 2,
+    "name": "GOST",
+    "font": [
+      "Times New Roman",
+      "Liberation Serif",
+      "serif"
+    ],
+    "fontSize": 13.0,
+    "nameFontSize": 14.0,
+    "stereotypeFontSize": 11.0,
+    "lineHeight": 18.0,
+    "paddingX": 8.0,
+    "paddingY": 4.0,
+    "borderWidth": 1.0,
+    "cornerRadius": 0.0,
+    "nameBold": true,
+    "kindBadge": false,
+    "colors": {
+      "text": "#000000",
+      "border": "#000000",
+      "fill": "#ffffff",
+      "headerFill": "#ffffff",
+      "edge": "#000000",
+      "badge": "#add1b2"
+    },
+    "orthogonalEdges": true,
+    "edgeMergeTargets": true,
+    "edgeEditable": true,
+    "edgeClearance": 12.0,
+    "edgePortSpacing": 20.0,
+    "edgeBendPenalty": 24.0,
+    "edgeSourceSide": "top",
+    "edgeTargetSide": "bottom",
+    "edgeWidth": 1.0,
+    "arrowSize": 12.0,
+    "edgeDashLength": 6.0,
+    "edgeDashGap": 4.0,
+    "interfaceHidesAttributes": true,
+    "showStereotype": true,
+    "templateNotation": "corner",
+    "memberIconStyle": "text",
+    "showMethodParams": true,
+    "showMethodReturnType": true
+  },
+  "positions": {
+    "class_action_command": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "class_algorithms": {
+      "x": 459.2177515962527,
+      "y": 409.9770821466511
+    },
+    "class_app_exception": {
+      "x": -618.398024181231,
+      "y": 701.8435142184406
+    },
+    "class_article": {
+      "x": 1375.2,
+      "y": 0.0
+    },
+    "class_b_s_t_iterator": {
+      "x": 1855.2,
+      "y": 0.0
+    },
+    "class_base_file": {
+      "x": 2320.8,
+      "y": 0.0
+    },
+    "class_binary_file": {
+      "x": 0.0,
+      "y": 1692.0
+    },
+    "class_binary_search_tree": {
+      "x": 2800.8,
+      "y": 0.0
+    },
+    "class_citizen": {
+      "x": 3280.8,
+      "y": 0.0
+    },
+    "class_console_u_i": {
+      "x": 0.0,
+      "y": 660.0
+    },
+    "class_container_exception": {
+      "x": -1009.090823758628,
+      "y": 1248.1363890719474
+    },
+    "class_court_traffic_case": {
+      "x": -3.289454191716686,
+      "y": 2021.0530993987977
+    },
+    "class_custom_stack": {
+      "x": 480.0,
+      "y": 660.0
+    },
+    "class_file_exception": {
+      "x": -537.6817323572353,
+      "y": 1253.8636614710188
+    },
+    "class_fine_system": {
+      "x": 2553.8334316474493,
+      "y": 2354.4448818330593
+    },
+    "class_input_exception": {
+      "x": -117.81809254748784,
+      "y": 1248.1363890719474
+    },
+    "class_input_validator": {
+      "x": 1440.0,
+      "y": 660.0
+    },
+    "class_license_deprivation": {
+      "x": 0.0,
+      "y": 2706.0
+    },
+    "class_mvd_fine": {
+      "x": 1348.4159066132252,
+      "y": 2100.0
+    },
+    "class_mvd_violation": {
+      "x": 1920.0,
+      "y": 1692.0
+    },
+    "class_stack_node": {
+      "x": 1920.0,
+      "y": 660.0
+    },
+    "class_string": {
+      "x": 2335.2,
+      "y": 660.0
+    },
+    "class_text_file": {
+      "x": 2400.0,
+      "y": 1692.0
+    },
+    "class_traffic_fine": {
+      "x": 1538.9439377421502,
+      "y": 2708.5490254676006
+    },
+    "class_traffic_violation": {
+      "x": 2880.0,
+      "y": 1692.0
+    },
+    "class_tree_node": {
+      "x": 2743.2,
+      "y": 660.0
+    },
+    "class_violation": {
+      "x": 3144.0,
+      "y": 660.0
+    },
+    "struct_violation_ptr_less": {
+      "x": 0.0,
+      "y": 1500.0
+    }
+  },
+  "collapsed": {
+    "class_action_command": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_algorithms": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_app_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_article": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_b_s_t_iterator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_base_file": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_binary_file": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_binary_search_tree": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_citizen": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_console_u_i": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_container_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_court_traffic_case": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_custom_stack": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_fine_system": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_input_validator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_license_deprivation": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_mvd_fine": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_mvd_violation": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_stack_node": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_string": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_text_file": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_traffic_fine": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_traffic_violation": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_tree_node": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_violation": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_violation_ptr_less": {
+      "attributes": false,
+      "methods": false
+    }
+  },
+  "hidden": {
+    "class_action_command": false,
+    "class_algorithms": false,
+    "class_app_exception": false,
+    "class_article": false,
+    "class_b_s_t_iterator": false,
+    "class_base_file": false,
+    "class_binary_file": false,
+    "class_binary_search_tree": false,
+    "class_citizen": false,
+    "class_console_u_i": false,
+    "class_container_exception": false,
+    "class_court_traffic_case": false,
+    "class_custom_stack": false,
+    "class_file_exception": false,
+    "class_fine_system": false,
+    "class_input_exception": false,
+    "class_input_validator": false,
+    "class_license_deprivation": false,
+    "class_mvd_fine": false,
+    "class_mvd_violation": false,
+    "class_stack_node": false,
+    "class_string": false,
+    "class_text_file": false,
+    "class_traffic_fine": false,
+    "class_traffic_violation": false,
+    "class_tree_node": false,
+    "class_violation": false,
+    "struct_violation_ptr_less": false
+  },
+  "hiddenRelationTypes": [],
+  "connections": [],
+  "notes": []
+}
